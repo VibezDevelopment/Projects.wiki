@@ -6,7 +6,7 @@ Arguments surrounded by `<>` are required, and arguments surrounded by `[]` are 
 <br><br>
 
 **General usage:** `<prefix><settings>` 
-
+<br><br>
 ## `unverifiedrole`
 
 **Arguments:** `<rolename>`
