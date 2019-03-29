@@ -7,3 +7,7 @@
     * [🤖 Bot](https://github.com/VibezDevelopment/Projects/wiki/settings_bot)
     * [✔️ Verification](https://github.com/VibezDevelopment/Projects/wiki/settings_verification)
     * [🗣️Shifts](https://github.com/VibezDevelopment/Projects/wiki/settings_shifts) 
+* [Commands](https://github.com/VibezDevelopment/Projects/wiki/commands)
+    * [🏆 Ranking](https://github.com/VibezDevelopment/Projects/wiki/commands_ranking)
+    * [✔️ Verification](https://github.com/VibezDevelopment/Projects/wiki/commands_verification)
+    * [🗣️ Shifts](https://github.com/VibezDevelopment/Projects/wiki/commands_shifts)
