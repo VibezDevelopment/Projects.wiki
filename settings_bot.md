@@ -5,7 +5,7 @@
 Arguments surrounded by `<>` are required, and arguments surrounded by `[]` are optional. Do not include `<>` nor `[]` when running commands!
 <br><br>
 
-**General usage:** `<prefix><settings>` 
+**General usage:** `<prefix><setting> <value>` 
 <br><br>
 ## `prefix`
 
@@ -13,4 +13,4 @@ Arguments surrounded by `<>` are required, and arguments surrounded by `[]` are 
 
 **Description:** Change the prefix of the bot. \(Current server only\)
 
-**Example:** `vsettings prefix !`
+**Example:** `vprefix !`
